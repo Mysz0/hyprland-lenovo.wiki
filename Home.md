@@ -22,6 +22,6 @@ Welcome to the **Hyprland-Dots** Wiki! This page contains essential information 
   You’ll need **Hyprland**, **Waybar**, **Wofi**, **Hyprpaper**, and other utilities like `kitty`, `neofetch`, and `hyprlock`.
 
 - **Where can I find community support?**  
-  For discussions and support, visit our [Discussions page](https://github.com/yourusername/Hyprland-Dots/discussions).
+  For discussions and support, visit our [Discussions page](https://github.com/Mysz0/Hyprland-Dots/discussions).
 
 Thank you for using **Hyprland-Dots**! Enjoy your Wayland experience! 😊
